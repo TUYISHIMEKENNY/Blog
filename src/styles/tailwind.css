@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Background Colors */
+    --color-background: #ffffff; /* white */
+    --color-foreground: #111827; /* gray-900 */
+    --color-surface: #f9fafb; /* gray-50 */
+    
+    /* Border & Input */
+    --color-border: #e5e7eb; /* gray-200 */
+    --color-input: #e5e7eb; /* gray-200 */
+    --color-ring: #22c55e; /* green-500 */
+    
+    /* Card Colors */
+    --color-card: #ffffff; /* white */
+    --color-card-foreground: #111827; /* gray-900 */
+    
+    /* Popover Colors */
+    --color-popover: #ffffff; /* white */
+    --color-popover-foreground: #111827; /* gray-900 */
+    
+    /* Muted Colors */
+    --color-muted: #f9fafb; /* gray-50 */
+    --color-muted-foreground: #6b7280; /* gray-500 */
+    
+    /* Primary Colors - Growth energy and positive financial action */
+    --color-primary: #22c55e; /* green-500 */
+    --color-primary-foreground: #ffffff; /* white */
+    
+    /* Secondary Colors - Professional depth and reading comfort */
+    --color-secondary: #1f2937; /* gray-800 */
+    --color-secondary-foreground: #ffffff; /* white */
+    
+    /* Accent Colors - Opportunity highlights and call-to-action warmth */
+    --color-accent: #f59e0b; /* amber-500 */
+    --color-accent-foreground: #ffffff; /* white */
+    
+    /* Destructive/Error Colors - Clear problem identification with helpful tone */
+    --color-destructive: #ef4444; /* red-500 */
+    --color-destructive-foreground: #ffffff; /* white */
+    --color-error: #ef4444; /* red-500 */
+    --color-error-foreground: #ffffff; /* white */
+    
+    /* Success Colors - Achievement celebration and positive reinforcement */
+    --color-success: #10b981; /* emerald-500 */
+    --color-success-foreground: #ffffff; /* white */
+    
+    /* Warning Colors - Important alerts without creating panic */
+    --color-warning: #f59e0b; /* amber-500 */
+    --color-warning-foreground: #ffffff; /* white */
+    
+    /* Text Colors */
+    --color-text-primary: #111827; /* gray-900 */
+    --color-text-secondary: #6b7280; /* gray-500 */
+    
+    /* Trust Builder */
+    --color-trust: #3b82f6; /* blue-500 */
+    --color-trust-foreground: #ffffff; /* white */
+    
+    /* African-Inspired Earth Tones */
+    --color-earth-brown: #8B4513; /* saddle-brown */
+    --color-earth-tan: #CD853F; /* peru */
+    
+    /* Conversion CTA */
+    --color-cta: #dc2626; /* red-600 */
+    --color-cta-foreground: #ffffff; /* white */
+    
+    /* Spacing & Layout */
+    --radius: 0.5rem; /* 8px */
+  }
+  
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+  }
+  
+  .font-accent {
+    font-family: 'Playfair Display', serif;
+    font-weight: 600;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  .transition-smooth {
+    transition: all 300ms ease-in-out;
+  }
+  
+  .shadow-brand {
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  }
+  
+  .shadow-brand-lg {
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  }
+}
